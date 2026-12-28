@@ -1,5 +1,5 @@
 import json
-from index_and_query import search, ROOT
+from search_db import search, ROOT
 
 tests = json.load(open(ROOT / "clean_data" / "test_questions.json", encoding="utf-8"))
 stats = {"ta": [0, 0, 0], "en": [0, 0, 0]}          # top1, top3, total
