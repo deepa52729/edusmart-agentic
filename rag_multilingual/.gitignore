@@ -1,0 +1,4 @@
+*.npy
+raw_data/
+old/
+__pycache__/

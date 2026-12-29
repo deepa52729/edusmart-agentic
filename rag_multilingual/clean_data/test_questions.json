@@ -1,0 +1,191 @@
+[
+ {
+  "q": "கனசதுரத்திற்கு எத்தனை முகங்கள் உள்ளன?",
+  "pages": [
+   2,
+   5
+  ],
+  "lang": "ta"
+ },
+ {
+  "q": "கனசெவ்வகத்திற்கு எத்தனை விளிம்புகள் உள்ளன?",
+  "pages": [
+   2
+  ],
+  "lang": "ta"
+ },
+ {
+  "q": "How many edges does a cuboid have?",
+  "pages": [
+   2
+  ],
+  "lang": "en"
+ },
+ {
+  "q": "கோளத்திற்கு முனைகள் உண்டா?",
+  "pages": [
+   2,
+   3
+  ],
+  "lang": "ta"
+ },
+ {
+  "q": "கண்ணாடியில் பிம்பம் எப்படி மாறும்?",
+  "pages": [
+   9
+  ],
+  "lang": "ta"
+ },
+ {
+  "q": "சமச்சீர் கோடு என்றால் என்ன?",
+  "pages": [
+   10,
+   11
+  ],
+  "lang": "ta"
+ },
+ {
+  "q": "ஒரு சதுரத்தை எத்தனை வழிகளில் சமச்சீராக பிரிக்கலாம்?",
+  "pages": [
+   10,
+   11
+  ],
+  "lang": "ta"
+ },
+ {
+  "q": "What is an angle?",
+  "pages": [
+   17
+  ],
+  "lang": "en"
+ },
+ {
+  "q": "கோணம் என்றால் என்ன?",
+  "pages": [
+   17
+  ],
+  "lang": "ta"
+ },
+ {
+  "q": "மூலைமட்டத்தின் கோண அளவு என்ன?",
+  "pages": [
+   21
+  ],
+  "lang": "ta"
+ },
+ {
+  "q": "கூகல் என்றால் என்ன?",
+  "pages": [
+   27
+  ],
+  "lang": "ta"
+ },
+ {
+  "q": "பெரிய எண்களில் காற்புள்ளி ஏன் இடுகிறோம்?",
+  "pages": [
+   27
+  ],
+  "lang": "ta"
+ },
+ {
+  "q": "ஒரு மீட்டர் எத்தனை சென்டிமீட்டர்?",
+  "pages": [
+   63
+  ],
+  "lang": "ta"
+ },
+ {
+  "q": "9000 மீட்டரை கிலோமீட்டராக மாற்றுவது எப்படி?",
+  "pages": [
+   67
+  ],
+  "lang": "ta"
+ },
+ {
+  "q": "How to subtract hours and minutes when minutes are not enough?",
+  "pages": [
+   77
+  ],
+  "lang": "en"
+ },
+ {
+  "q": "உருவ விளக்கப்படம் என்றால் என்ன?",
+  "pages": [
+   88
+  ],
+  "lang": "ta"
+ },
+ {
+  "q": "How many faces does a cube have?",
+  "pages": [
+   2,
+   5
+  ],
+  "lang": "en"
+ },
+ {
+  "q": "Does a sphere have any vertices or edges?",
+  "pages": [
+   2,
+   3
+  ],
+  "lang": "en"
+ },
+ {
+  "q": "How many degrees are there in a right angle?",
+  "pages": [
+   20,
+   21
+  ],
+  "lang": "en"
+ },
+ {
+  "q": "What is a googol?",
+  "pages": [
+   27
+  ],
+  "lang": "en"
+ },
+ {
+  "q": "How many centimetres make a metre?",
+  "pages": [
+   62,
+   63
+  ],
+  "lang": "en"
+ },
+ {
+  "q": "What is a pictograph?",
+  "pages": [
+   88,
+   89
+  ],
+  "lang": "en"
+ },
+ {
+  "q": "What is a line of symmetry?",
+  "pages": [
+   11,
+   12,
+   13
+  ],
+  "lang": "en"
+ },
+ {
+  "q": "What is a mirror image?",
+  "pages": [
+   9,
+   10
+  ],
+  "lang": "en"
+ },
+ {
+  "q": "How many kilometres are in 9000 metres?",
+  "pages": [
+   64,
+   65,
+   67
+  ],
+  "lang": "en"
+ }
+]
